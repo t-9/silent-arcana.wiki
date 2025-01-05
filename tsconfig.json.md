@@ -22,3 +22,28 @@ TypeScript がモジュールを探すときのアルゴリズムを指定する
 "node" にすると Node.js と同じ探し方になる。  
 だから import ... from '...' のときに Node.js 風の方法でファイルを探してくれる。  
 React や Node.js のプロジェクトでよく使われる設定。
+
+### strict
+型チェックをどの程度厳しくするかを一括で管理するフラグ。  
+これを true にすると、TypeScript の「厳格モード」がオンになる。
+
+### esModuleInterop
+CommonJS（require）形式で書かれたライブラリを、ES Modules（import / export）形式で読み込みやすくしてくれる設定。  
+true にすると、既存のライブラリとの相性がぐっと良くなる。  
+これがあると import defaultExport from 'xxx' みたいに柔軟に扱えるようになる。  
+便利だから、多くのプロジェクトで有効になっている。
+
+### sourceMap
+TypeScript から生成された JavaScript に対応する「ソースマップ」を出力するかどうかを決める。
+true にするとデバッグ時に元の TypeScript の行数やコードを見られるから、とっても便利。  
+たとえばブラウザの開発者ツールでエラー行を確認するときに、どの行でエラーが起きているかが一目でわかるようになる。
+
+### outDir
+コンパイル後の JavaScript ファイルをどのディレクトリに入れるかを指定する
+
+### resolveJsonModule
+これを true にすると、TypeScript のコードの中で .json ファイルを import することができるようになる。  
+import data from './data.json' みたいな書き方が気軽にできて、Mock データや設定ファイルを直接読める。
+
+### skipLibCheck
+外部ライブラリの型定義ファイル (.d.ts) を細かくチェックしないようにして、ビルド速度を上げるオプション。
