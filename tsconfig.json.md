@@ -47,3 +47,29 @@ import data from './data.json' みたいな書き方が気軽にできて、Mock
 
 ### skipLibCheck
 外部ライブラリの型定義ファイル (.d.ts) を細かくチェックしないようにして、ビルド速度を上げるオプション。
+
+### noUnusedLocals
+使っていない変数があるとエラーにして教えてくれるオプション。
+
+### noUnusedParameters
+使っていないパラメータがあるとエラーにして教えてくれるオプション。
+
+### removeComments
+コンパイル後のファイルからコメントを消すかどうか。  
+本番にあげるファイルを少しでも軽くしたいときに使われる。
+
+## include
+コンパイルの対象にするファイルの場所
+
+## exclude
+コンパイルから外すフォルダ
+
+## ts-node
+TypeScript のファイルをコンパイルなしで実行できるツール
+
+### esm
+ES Modules をそのまま使えるようにする設定
+
+### experimentalSpecifierResolution
+"node"を指定すると、Node.js のモジュール解決を使う、実験的機能が有効になる。  
+新しめの機能だから、環境に合わせて注意する必要がある。
