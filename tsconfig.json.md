@@ -16,3 +16,9 @@ TypeScript をコンパイルした結果を、どの JavaScript バージョン
 ES ModulesはECMAScriptの標準仕様に準拠している。  
 CommonJSはNode.js独自の仕組みだから、ブラウザではそのまま動かない場合が多い。  
 ES Modulesならブラウザでも動くし、Node.jsでも設定次第で使える。  
+
+### moduleResolution
+TypeScript がモジュールを探すときのアルゴリズムを指定する設定。  
+"node" にすると Node.js と同じ探し方になる。  
+だから import ... from '...' のときに Node.js 風の方法でファイルを探してくれる。  
+React や Node.js のプロジェクトでよく使われる設定。
